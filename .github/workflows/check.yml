@@ -1,0 +1,29 @@
+# Every change: the scripts' types and tests, and each language file read as
+# the program reads it, so nothing Weblate or the AI wrote breaks a site.
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: uhlaka-devs/uhlaka
+          path: uhlaka
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: cd uhlaka && bun install --frozen-lockfile
+      - run: bun run typecheck
+      - run: bun test
+      - name: Each language as the program reads it
+        run: |
+          jq -r '.languages[] | "\(.language)\t\(.name)"' languages.config.json | while IFS=$'\t' read -r code name; do
+            [ -f "core/$code.json" ] || continue
+            bun uhlaka/tools/languages.ts pack "core/$code.json" "$code" "$name" "/tmp/$code.json"
+          done

@@ -1,0 +1,48 @@
+# Keeps the English up to date with uhlaka's main branch, and drafts by AI
+# what each language lacks (ADR 0137 d3), as translations Weblate's reviewers
+# still review. A person's translation is never replaced. Without the secret
+# ANTHROPIC_API_KEY only the English is brought up to date.
+name: sync
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      language:
+        description: 'Only this language (fr, pt-BR…); all when empty'
+        required: false
+permissions:
+  contents: write
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: uhlaka-devs/uhlaka
+          path: uhlaka
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: cd uhlaka && bun install --frozen-lockfile
+      - name: English from the program
+        run: bun uhlaka/tools/languages.ts source core/en.json
+      - name: Drafts by AI for what is missing
+        if: env.HAS_KEY == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ inputs.language }}
+        run: |
+          jq -r '.languages[] | select(.shipped != true) | "\(.language)\t\(.name)"' languages.config.json | while IFS=$'\t' read -r code name; do
+            if [ -n "$ONLY" ] && [ "$ONLY" != "$code" ]; then continue; fi
+            bun scripts/draft.ts core/en.json "core/$code.json" "$code" --name="$name"
+          done
+      - name: Keep what changed
+        run: |
+          git config user.name 'uhlaka-languages'
+          git config user.email 'uhlaka-languages@users.noreply.github.com'
+          git add core
+          git diff --cached --quiet || (git commit -m "English from uhlaka, and drafts by AI for what was missing" && git push)

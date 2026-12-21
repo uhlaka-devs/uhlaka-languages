@@ -1,0 +1,22 @@
+source,target,explanation
+page,,one page of the site (Pages); not a web page in general
+entry,,"one item of a content type, like a post, a product or an event"
+content type,,"a kind of entries the owner defines (Posts, Products, Events)"
+post,,"an entry of the built-in type Posts, a blog article"
+block,,"one piece of a page (a heading, a picture, a form); not a building block of code"
+section,,"a reusable group of blocks shown on several pages (the header, the footer, a pop-up)"
+layout,,which sections surround a page
+style,,"the site's look: colours, fonts, spacing; never 'theme'"
+template,,the page an entry of a type is drawn with
+ready-made,,"made by Uhlaka for the owner to start from (ready-made parts, ready-made sites)"
+draft,,a change not yet published
+publish,,make visible to visitors
+owner,,the person who may do everything on the site
+editor,,a person who may change any content; also the visual editor of pages (context tells which)
+author,,a person who writes their own entries
+visitor,,"someone who reads the site, with or without an account"
+member,,a visitor with a membership level
+extension,,an add-on installed on the site; never plugin
+media,,the site's library of pictures and files
+"shop, order, coupon, gift card",,the shop's usual words in that language's online shops
+"sign in, sign out",,the usual words of that language's apps

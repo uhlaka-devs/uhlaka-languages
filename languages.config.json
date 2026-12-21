@@ -1,0 +1,12 @@
+{
+  "languages": [
+    { "language": "ro", "name": "Română", "shipped": true },
+    { "language": "fr", "name": "Français" },
+    { "language": "es", "name": "Español" },
+    { "language": "pt", "name": "Português" },
+    { "language": "pt-BR", "name": "Português do Brasil" },
+    { "language": "it", "name": "Italiano" }
+  ],
+  "offerAt": 0.9,
+  "weblate": { "url": "https://hosted.weblate.org", "project": "uhlaka", "core": "core" }
+}

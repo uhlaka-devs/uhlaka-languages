@@ -1,0 +1,58 @@
+# The packs of one release of Uhlaka and the list sites read (ADR 0137 d4):
+# run by hand, or by uhlaka's release workflow, with the version released.
+# Needs the secret UHLAKA_EXTENSION_KEY (the key that signs extensions, whose
+# public half is in UHLAKA_KEYS) and, for how much people reviewed,
+# WEBLATE_TOKEN.
+name: release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'The version of Uhlaka, without v (1.0.0-beta.1)'
+        required: true
+  repository_dispatch:
+    types: [uhlaka-released]
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version || github.event.client_payload.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: uhlaka-devs/uhlaka
+          ref: v${{ inputs.version || github.event.client_payload.version }}
+          path: uhlaka
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: cd uhlaka && bun install --frozen-lockfile
+      - name: The key, for this run only
+        env:
+          KEY: ${{ secrets.UHLAKA_EXTENSION_KEY }}
+        run: |
+          [ -n "$KEY" ] || { echo 'The secret UHLAKA_EXTENSION_KEY is not set.'; exit 1; }
+          printf '%s' "$KEY" > "$RUNNER_TEMP/key.json"
+      - name: The list published before
+        run: gh release download catalog --pattern languages.json --dir "$RUNNER_TEMP/before" || echo 'No list yet.'
+      - name: Packs and the list
+        env:
+          WEBLATE_TOKEN: ${{ secrets.WEBLATE_TOKEN }}
+        run: bun scripts/release.ts uhlaka "$VERSION" --key "$RUNNER_TEMP/key.json" --out dist --catalog "$RUNNER_TEMP/before/languages.json"
+      - name: Published
+        run: |
+          ensure() { gh release view "$1" >/dev/null 2>&1 || gh release create "$1" --title "$2" --notes "$3" --latest=false; }
+          ensure "uhlaka-v$VERSION" "Languages for Uhlaka $VERSION" "The community's language packs for Uhlaka $VERSION, signed. Sites download them from Settings."
+          ls dist/*.json | grep -v languages.json | xargs -r gh release upload "uhlaka-v$VERSION" --clobber
+          if [ -d dist/extensions ]; then
+            ensure extensions 'Languages for extensions' "The words of Uhlaka's extensions in the community's languages."
+            gh release upload extensions dist/extensions/*.json --clobber
+          fi
+          ensure catalog 'The list of languages' 'languages.json: the list every site reads.'
+          gh release upload catalog dist/languages.json --clobber
+      - if: always()
+        run: rm -f "$RUNNER_TEMP/key.json"
