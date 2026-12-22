@@ -1,0 +1,21 @@
+{
+  "Amount": "Montant",
+  "Card": "Carte bancaire",
+  "Card payments": "Paiements par carte",
+  "Check a payment": "Vérifier un paiement",
+  "Check the card payment": "Vérifier le paiement par carte",
+  "Currency": "Devise",
+  "Hear from Stripe": "Recevoir les réponses de Stripe",
+  "Order": "Commande",
+  "Order number": "Numéro de commande",
+  "Pay by card": "Payer par carte",
+  "Payment": "Paiement",
+  "Payments": "Paiements",
+  "Refund by card": "Rembourser sur la carte",
+  "Secret key (sk_live_… or sk_test_…)": "Clé secrète (sk_live_… ou sk_test_…)",
+  "Settings": "Réglages",
+  "State": "État",
+  "Stripe session": "Session Stripe",
+  "Take a renewal by the card kept": "Encaisser un renouvellement avec la carte enregistrée",
+  "Webhook signing secret (whsec_…)": "Secret de signature du webhook (whsec_…)"
+}

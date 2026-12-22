@@ -1,0 +1,15 @@
+{
+  "Settings": "Setări",
+  "The service account's key (the JSON file Google gives, pasted whole)": "Cheia contului de serviciu (fișierul JSON dat de Google, lipit întreg)",
+  "The property: the site's address, such as https://example.com/, or sc-domain:example.com": "Proprietatea: adresa site-ului, ca https://example.com/, sau sc-domain:example.com",
+  "Reports kept": "Rapoarte păstrate",
+  "Asked": "Cerut",
+  "When": "Când",
+  "Report": "Raport",
+  "Clicks": "Clicuri",
+  "Times shown": "Afișări",
+  "Average position": "Poziția medie",
+  "Clicks for each 100 times shown": "Clicuri la 100 de afișări",
+  "What people searched for: clicks, and # the average position": "Ce au căutat oamenii: clicuri și # poziția medie",
+  "The pages they found: clicks, and # the average position": "Paginile pe care le-au găsit: clicuri și # poziția medie"
+}

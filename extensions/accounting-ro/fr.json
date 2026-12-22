@@ -1,0 +1,19 @@
+{
+  "API secret (Oblio), API token (SmartBill) or private key (FGO)": "Secret d’API (Oblio), jeton d’API (SmartBill) ou clé privée (FGO)",
+  "E-mail of the account (Oblio, SmartBill)": "E-mail du compte (Oblio, SmartBill)",
+  "FGO only: your site's address, as authorised in FGO's API settings": "FGO uniquement : l’adresse de votre site, telle qu’autorisée dans les réglages API de FGO",
+  "FGO's test environment (invoices that are not real)": "Environnement de test de FGO (factures fictives)",
+  "Make the invoice": "Créer la facture",
+  "Make the storno": "Créer la facture d’annulation (storno)",
+  "Mark a paid order's invoice as collected": "Marquer comme encaissée la facture d’une commande payée",
+  "Romanian accounting software integration": "Intégration avec les logiciels de comptabilité roumains",
+  "Series of the invoices": "Série des factures",
+  "Series of the storno invoices (empty for the same)": "Série des factures d’annulation (vide : la même)",
+  "Settings": "Réglages",
+  "Software": "Logiciel",
+  "The company's CIF": "CIF (numéro fiscal roumain) de l’entreprise",
+  "Warehouse, when the app keeps stock (empty for none)": "Entrepôt, quand le logiciel gère le stock (vide : aucun)",
+  "fgo": "FGO",
+  "oblio": "Oblio",
+  "smartbill": "SmartBill"
+}

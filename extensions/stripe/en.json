@@ -1,0 +1,21 @@
+{
+  "Amount": "Amount",
+  "Card": "Card",
+  "Card payments": "Card payments",
+  "Check a payment": "Check a payment",
+  "Check the card payment": "Check the card payment",
+  "Currency": "Currency",
+  "Hear from Stripe": "Hear from Stripe",
+  "Order": "Order",
+  "Order number": "Order number",
+  "Pay by card": "Pay by card",
+  "Payment": "Payment",
+  "Payments": "Payments",
+  "Refund by card": "Refund by card",
+  "Secret key (sk_live_… or sk_test_…)": "Secret key (sk_live_… or sk_test_…)",
+  "Settings": "Settings",
+  "State": "State",
+  "Stripe session": "Stripe session",
+  "Take a renewal by the card kept": "Take a renewal by the card kept",
+  "Webhook signing secret (whsec_…)": "Webhook signing secret (whsec_…)"
+}

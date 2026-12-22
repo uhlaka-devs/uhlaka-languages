@@ -1,0 +1,19 @@
+{
+  "Settings": "Setări",
+  "API key": "Cheie API",
+  "Point of sale signature (XXXX-XXXX-XXXX-XXXX-XXXX)": "Semnătura punctului de vânzare (XXXX-XXXX-XXXX-XXXX-XXXX)",
+  "NETOPIA's public key (the .cer file's text, BEGIN PUBLIC KEY…)": "Cheia publică NETOPIA (textul fișierului .cer, BEGIN PUBLIC KEY…)",
+  "Test account (sandbox)": "Cont de test (sandbox)",
+  "Payments": "Plăți",
+  "Reference sent to NETOPIA": "Referința trimisă la NETOPIA",
+  "Order": "Comandă",
+  "Order number": "Numărul comenzii",
+  "Amount": "Sumă",
+  "Currency": "Monedă",
+  "NETOPIA id": "Id NETOPIA",
+  "State": "Stare",
+  "Pay by card": "Plată cu cardul",
+  "Hear from NETOPIA": "Ascultă NETOPIA",
+  "Card (NETOPIA)": "Card (NETOPIA)",
+  "Card payments (NETOPIA)": "Plăți cu cardul (NETOPIA)"
+}
