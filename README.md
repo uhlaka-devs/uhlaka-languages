@@ -20,7 +20,7 @@ when a reviewer of that language approves them.
 | `core/<language>.json` | One language, written by Weblate (and by the AI's first pass for what nobody has translated yet). |
 | `extensions/<name>/` | The words of one extension of `uhlaka-extensions`, keyed by their English (`bun scripts/extension-source.ts <checkout>`). Run it again when an extension changes its words: `sync` does not. |
 | `languages.config.json` | The languages offered, their names in themselves, and the share translated before one is offered (90%, AI drafts counting). |
-| `glossary.csv`, `scripts/glossary.ts` | The admin's names for its things, Weblate's glossary and the AI's. |
+| `glossary/<language>.csv` | The names of Uhlaka's things in that language: Weblate's glossary, and what the AI's first pass is told. `en.csv` has the terms and their meanings alone, for a new language. |
 
 ## How a language reaches a site
 
@@ -50,7 +50,7 @@ when a reviewer of that language approves them.
   `placeholders:r"\{\w+\}"`. Push to `main`.
 - A component per extension: file format **JSON file**, file mask
   `extensions/<name>/*.json`, base `extensions/<name>/en.json`.
-- Glossary: import `glossary.csv`.
+- Glossary: upload `glossary/<language>.csv` to each language of the glossary component (format: CSV file).
 - Reviewers: the team for Romanian; for another language, chosen from those
   who translated a good share of it, then proposed by them.
 

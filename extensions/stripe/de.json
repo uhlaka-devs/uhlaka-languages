@@ -1,0 +1,21 @@
+{
+  "Amount": "Betrag",
+  "Card": "Karte",
+  "Card payments": "Kartenzahlungen",
+  "Check a payment": "Zahlung prüfen",
+  "Check the card payment": "Kartenzahlung prüfen",
+  "Currency": "Währung",
+  "Hear from Stripe": "Rückmeldung von Stripe empfangen",
+  "Order": "Bestellung",
+  "Order number": "Bestellnummer",
+  "Pay by card": "Mit Karte bezahlen",
+  "Payment": "Zahlung",
+  "Payments": "Zahlungen",
+  "Refund by card": "Auf die Karte erstatten",
+  "Secret key (sk_live_… or sk_test_…)": "Geheimer Schlüssel (sk_live_… oder sk_test_…)",
+  "Settings": "Einstellungen",
+  "State": "Status",
+  "Stripe session": "Stripe-Sitzung",
+  "Take a renewal by the card kept": "Verlängerung von der gespeicherten Karte einziehen",
+  "Webhook signing secret (whsec_…)": "Signaturschlüssel des Webhooks (whsec_…)"
+}

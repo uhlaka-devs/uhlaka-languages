@@ -1,0 +1,67 @@
+source,target,context,developer_comments
+page,Seite,,one page of the site (Pages); not a web page in general
+entry,Eintrag,,"one item of a content type, like a post, a product or an event"
+content type,Inhaltstyp,,"a kind of entries the owner defines (Posts, Products, Events)"
+post,Beitrag,,"an entry of the built-in type Posts, a blog article"
+block,Block,,"one piece of a page (a heading, a picture, a form); not a building block of code"
+section,Abschnitt,,"a reusable group of blocks shown on several pages (the header, the footer, a pop-up)"
+layout,Layout,,which sections surround a page
+style,Stil,,"the site's look: colours, fonts, spacing; never 'theme'"
+design,Design,menu,the screen where the look of the site is set (Design)
+template,Vorlage,,the page an entry of a type is drawn with
+header,Kopfzeile,,the top of every page
+footer,Fußzeile,,the bottom of every page
+sidebar,Seitenleiste,,the narrow column beside a page's blocks
+hero,Aufmacher,,"the big opening of a page: a title, a few words and buttons"
+pop-up,Pop-up,,a section that opens over the page
+typeface,Schriftart,,"a font family, for headings or for text"
+ready-made,vorgefertigt,,"made by Uhlaka for the owner to start from (ready-made parts, ready-made sites)"
+draft,Entwurf,,a change not yet published
+publish,veröffentlichen,,make visible to visitors
+preview,Vorschau,,a draft seen before it is published
+review,Prüfung,content,reading an entry before it is published
+review,Bewertung,shop,"what a buyer says of a product, with stars"
+category,Kategorie,,a group of entries
+tag,Schlagwort,,a word that cuts across categories
+owner,Inhaber,,the person who may do everything on the site
+editor,Redakteur,person,a person who may change any content
+editor,Editor,tool,the visual editor of pages
+author,Autor,,a person who writes their own entries
+contributor,Mitarbeiter,,a person who writes entries that others publish
+visitor,Besucher,,"someone who reads the site, with or without an account"
+member,Mitglied,,a visitor with a membership level
+extension,Erweiterung,,an add-on installed on the site; never plugin
+media,Medien,,the site's library of pictures and files (Media)
+media library,Mediathek,,"the same library, when named in a sentence"
+file,Datei,,a file of any kind
+upload,hochladen,,send a file to the site
+download,herunterladen,,bring a file from the site
+link,Link,,what leads to another page
+site,Website,,what the owner makes with Uhlaka
+admin,Verwaltung,,the part of the program only its people see
+settings,Einstellungen,,"the screen Settings, and what is set"
+Me,Mein Konto,menu,the screen of one's own account in the admin
+search engines,Suchmaschinen,,"Google, Bing and the like"
+backup,Backup,,the whole site in one file
+sign in,anmelden,,open one's account
+sign out,abmelden,,leave one's account
+password,Passwort,,
+passkey,Passkey,,"signing in with a fingerprint, a face or a PIN"
+two-factor sign-in,Zwei-Faktor-Anmeldung,,a code from an app after the password
+backup codes,Ersatzcodes,,one-time codes for who lost their phone; not a backup of the site
+shop,Shop,,the part of the site that sells
+order,Bestellung,,what a buyer bought at once; not a sequence
+cart,Warenkorb,,what a buyer has chosen so far
+checkout,Kasse,,the page where an order is placed
+stock,Lagerbestand,,how many of a product are left
+variant,Variante,shop,"a product's size, colour and so on"
+coupon,Rabattcode,,a code that lowers the price
+gift card,Geschenkkarte,,a code that pays an order
+credit note,Rechnungskorrektur,,the paper that takes back all or part of an invoice
+VAT,MwSt.,,the tax added to a price
+courier,Paketdienst,,the company that delivers
+wishlist,Wunschliste,,products a visitor keeps for later
+subscription,Abonnement,,what renews and is paid again
+newsletter,Newsletter,,letters sent to those who signed up
+booking,Buchung,,a time or a night a visitor takes
+deposit,Anzahlung,,the part of a price paid first

@@ -1,0 +1,67 @@
+source,target,context,developer_comments
+page,pagină,,one page of the site (Pages); not a web page in general
+entry,intrare,,"one item of a content type, like a post, a product or an event"
+content type,tip de conținut,,"a kind of entries the owner defines (Posts, Products, Events)"
+post,articol,,"an entry of the built-in type Posts, a blog article"
+block,bloc,,"one piece of a page (a heading, a picture, a form); not a building block of code"
+section,secțiune,,"a reusable group of blocks shown on several pages (the header, the footer, a pop-up)"
+layout,layout,,which sections surround a page
+style,stil,,"the site's look: colours, fonts, spacing; never 'theme'"
+design,design,menu,the screen where the look of the site is set (Design)
+template,șablon,,the page an entry of a type is drawn with
+header,antet,,the top of every page
+footer,subsol,,the bottom of every page
+sidebar,bară laterală,,the narrow column beside a page's blocks
+hero,prezentare,,"the big opening of a page: a title, a few words and buttons"
+pop-up,pop-up,,a section that opens over the page
+typeface,font,,"a font family, for headings or for text"
+ready-made,gata făcut,,"made by Uhlaka for the owner to start from (ready-made parts, ready-made sites)"
+draft,ciornă,,a change not yet published
+publish,a publica,,make visible to visitors
+preview,previzualizare,,a draft seen before it is published
+review,verificare,content,reading an entry before it is published
+review,recenzie,shop,"what a buyer says of a product, with stars"
+category,categorie,,a group of entries
+tag,etichetă,,a word that cuts across categories
+owner,proprietar,,the person who may do everything on the site
+editor,editor,person,a person who may change any content
+editor,editor,tool,the visual editor of pages
+author,autor,,a person who writes their own entries
+contributor,colaborator,,a person who writes entries that others publish
+visitor,vizitator,,"someone who reads the site, with or without an account"
+member,membru,,a visitor with a membership level
+extension,extensie,,an add-on installed on the site; never plugin
+media,media,,the site's library of pictures and files (Media)
+media library,biblioteca media,,"the same library, when named in a sentence"
+file,fișier,,a file of any kind
+upload,a încărca,,send a file to the site
+download,a descărca,,bring a file from the site
+link,link,,what leads to another page
+site,site,,what the owner makes with Uhlaka
+admin,administrare,,the part of the program only its people see
+settings,setări,,"the screen Settings, and what is set"
+Me,Eu,menu,the screen of one's own account in the admin
+search engines,motoare de căutare,,"Google, Bing and the like"
+backup,backup,,the whole site in one file
+sign in,a te autentifica,,open one's account
+sign out,a ieși,,leave one's account
+password,parolă,,
+passkey,cheie de acces,,"signing in with a fingerprint, a face or a PIN"
+two-factor sign-in,verificarea în doi pași,,a code from an app after the password
+backup codes,coduri de rezervă,,one-time codes for who lost their phone; not a backup of the site
+shop,magazin,,the part of the site that sells
+order,comandă,,what a buyer bought at once; not a sequence
+cart,coș,,what a buyer has chosen so far
+checkout,finalizarea comenzii,,the page where an order is placed
+stock,stoc,,how many of a product are left
+variant,variantă,shop,"a product's size, colour and so on"
+coupon,cupon,,a code that lowers the price
+gift card,card cadou,,a code that pays an order
+credit note,factură de stornare,,the paper that takes back all or part of an invoice
+VAT,TVA,,the tax added to a price
+courier,curier,,the company that delivers
+wishlist,lista de dorințe,,products a visitor keeps for later
+subscription,abonament,,what renews and is paid again
+newsletter,newsletter,,letters sent to those who signed up
+booking,programare,,a time or a night a visitor takes
+deposit,avans,,the part of a price paid first
