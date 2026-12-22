@@ -1,0 +1,19 @@
+{
+  "API key": "Chave de API",
+  "Amount": "Valor",
+  "Card (NETOPIA)": "Cartão (NETOPIA)",
+  "Card payments (NETOPIA)": "Pagamentos com cartão (NETOPIA)",
+  "Currency": "Moeda",
+  "Hear from NETOPIA": "Receber os avisos da NETOPIA",
+  "NETOPIA id": "Id NETOPIA",
+  "NETOPIA's public key (the .cer file's text, BEGIN PUBLIC KEY…)": "Chave pública da NETOPIA (o texto do arquivo .cer, BEGIN PUBLIC KEY…)",
+  "Order": "Pedido",
+  "Order number": "Número do pedido",
+  "Pay by card": "Pagar com cartão",
+  "Payments": "Pagamentos",
+  "Point of sale signature (XXXX-XXXX-XXXX-XXXX-XXXX)": "Assinatura do ponto de venda (XXXX-XXXX-XXXX-XXXX-XXXX)",
+  "Reference sent to NETOPIA": "Referência enviada à NETOPIA",
+  "Settings": "Configurações",
+  "State": "Status",
+  "Test account (sandbox)": "Conta de teste (sandbox)"
+}

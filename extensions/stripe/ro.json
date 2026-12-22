@@ -1,0 +1,21 @@
+{
+  "Settings": "Setări",
+  "Secret key (sk_live_… or sk_test_…)": "Cheia secretă (sk_live_… sau sk_test_…)",
+  "Webhook signing secret (whsec_…)": "Secretul de semnare al webhook-ului (whsec_…)",
+  "Payments": "Plăți",
+  "Stripe session": "Sesiune Stripe",
+  "Order": "Comandă",
+  "Order number": "Numărul comenzii",
+  "Amount": "Sumă",
+  "Currency": "Monedă",
+  "Payment": "Plată",
+  "State": "Stare",
+  "Pay by card": "Plată cu cardul",
+  "Hear from Stripe": "Ascultă Stripe",
+  "Check a payment": "Verifică o plată",
+  "Take a renewal by the card kept": "Încasează o reînnoire cu cardul păstrat",
+  "Check the card payment": "Verifică plata cu cardul",
+  "Refund by card": "Rambursează pe card",
+  "Card": "Card",
+  "Card payments": "Plăți cu cardul"
+}

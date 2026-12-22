@@ -1,0 +1,19 @@
+{
+  "Settings": "Setări",
+  "oblio": "Oblio",
+  "The company's CIF": "CIF-ul firmei",
+  "Series of the invoices": "Seria facturilor",
+  "Series of the storno invoices (empty for the same)": "Seria facturilor de stornare (gol pentru aceeași)",
+  "Warehouse, when the app keeps stock (empty for none)": "Gestiunea, când aplicația ține stocul (gol pentru niciuna)",
+  "Mark a paid order's invoice as collected": "Marchează încasată factura unei comenzi plătite",
+  "FGO's test environment (invoices that are not real)": "Mediul de test FGO (facturi care nu sunt reale)",
+  "Make the invoice": "Fă factura",
+  "Make the storno": "Fă stornarea",
+  "Software": "Programul",
+  "Romanian accounting software integration": "Integrare programe de contabilitate (România)",
+  "smartbill": "SmartBill",
+  "fgo": "FGO",
+  "E-mail of the account (Oblio, SmartBill)": "Emailul contului (Oblio, SmartBill)",
+  "API secret (Oblio), API token (SmartBill) or private key (FGO)": "Secretul API (Oblio), tokenul API (SmartBill) sau cheia privată (FGO)",
+  "FGO only: your site's address, as authorised in FGO's API settings": "Doar FGO: adresa site-ului tău, așa cum e autorizată în Setări API din FGO"
+}

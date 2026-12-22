@@ -64,7 +64,7 @@ async function sign(uhlaka: string, file: string, key: string, url: string): Pro
 
 if (import.meta.main) {
   const args = Bun.argv.slice(2);
-  const value = (name: string): string => args[args.indexOf(`--${name}`) + 1] ?? '';
+  const value = (name: string): string => (args.includes(`--${name}`) ? (args[args.indexOf(`--${name}`) + 1] ?? '') : '');
   const words = args.filter((a, i) => !a.startsWith('--') && !args[i - 1]?.startsWith('--'));
   const [uhlakaDir, version] = words;
   if (!uhlakaDir || !version || !value('key') || !value('out')) throw new Error('usage: bun scripts/release.ts <uhlaka checkout> <version> --key <file.key.json> --out <folder> [--catalog <languages.json>]');

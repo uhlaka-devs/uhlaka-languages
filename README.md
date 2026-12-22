@@ -18,7 +18,7 @@ when a reviewer of that language approves them.
 | --- | --- |
 | `core/en.json` | English, every message of the program, in Weblate's i18next v4 form (a message that depends on a number as `<key>_one`, `<key>_other`, …). Written from `uhlaka`'s `main` by the `sync` workflow; never edit it by hand. |
 | `core/<language>.json` | One language, written by Weblate (and by the AI's first pass for what nobody has translated yet). |
-| `extensions/<name>/` | The words of one extension of `uhlaka-extensions`, keyed by their English (`bun scripts/extension-source.ts <checkout>`). |
+| `extensions/<name>/` | The words of one extension of `uhlaka-extensions`, keyed by their English (`bun scripts/extension-source.ts <checkout>`). Run it again when an extension changes its words: `sync` does not. |
 | `languages.config.json` | The languages offered, their names in themselves, and the share translated before one is offered (90%, AI drafts counting). |
 | `glossary.csv`, `scripts/glossary.ts` | The admin's names for its things, Weblate's glossary and the AI's. |
 

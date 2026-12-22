@@ -1,0 +1,15 @@
+{
+  "Asked": "Pedido",
+  "Average position": "Posición media",
+  "Clicks": "Clics",
+  "Clicks for each 100 times shown": "Clics por cada 100 veces mostrado",
+  "Report": "Informe",
+  "Reports kept": "Informes guardados",
+  "Settings": "Ajustes",
+  "The pages they found: clicks, and # the average position": "Las páginas que encontraron: clics y # la posición media",
+  "The property: the site's address, such as https://example.com/, or sc-domain:example.com": "La propiedad: la dirección del sitio, como https://example.com/, o sc-domain:example.com",
+  "The service account's key (the JSON file Google gives, pasted whole)": "La clave de la cuenta de servicio (el archivo JSON que da Google, pegado entero)",
+  "Times shown": "Veces mostrado",
+  "What people searched for: clicks, and # the average position": "Lo que buscó la gente: clics y # la posición media",
+  "When": "Cuándo"
+}
