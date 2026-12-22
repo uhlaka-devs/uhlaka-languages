@@ -17,7 +17,7 @@
  */
 import Anthropic from '@anthropic-ai/sdk';
 import { existsSync, readFileSync } from 'node:fs';
-import { GLOSSARY } from './glossary.ts';
+import { glossaryLines } from './glossary.ts';
 
 const FORMS = ['zero', 'one', 'two', 'few', 'many', 'other'] as const;
 type Form = (typeof FORMS)[number];
@@ -91,7 +91,7 @@ const instructions = (language: string, name: string): string =>
     'Each message has a key that says the screen it is on (admin.* is the admin, site.* is what visitors of a site read): use it as context.',
     'Keep every {place} exactly as it is, untranslated, and keep the meaning of what fills it. Keep Markdown, HTML entities, quotes used as labels and keyboard keys.',
     'For a message given as forms for a number, answer with exactly the forms asked for, each a whole sentence or phrase for that form.',
-    `Use these words for the admin's things, consistently:\n${GLOSSARY.map((g) => `- ${g.english}: ${g.note}`).join('\n')}`,
+    `Use these words for Uhlaka's things, consistently, inflected as the sentence needs:\n${glossaryLines(language)}`,
     'Answer with one JSON object only: each key as given, its value the translation (a string, or an object of forms).',
   ].join('\n\n');
 

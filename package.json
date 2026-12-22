@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "typecheck": "tsc --noEmit -p .",
-    "test": "bun test"
+    "test": "bun test ./test/"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0"

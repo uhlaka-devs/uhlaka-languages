@@ -1,0 +1,67 @@
+source,target,context,developer_comments
+page,pagina,,one page of the site (Pages); not a web page in general
+entry,voce,,"one item of a content type, like a post, a product or an event"
+content type,tipo di contenuto,,"a kind of entries the owner defines (Posts, Products, Events)"
+post,articolo,,"an entry of the built-in type Posts, a blog article"
+block,blocco,,"one piece of a page (a heading, a picture, a form); not a building block of code"
+section,sezione,,"a reusable group of blocks shown on several pages (the header, the footer, a pop-up)"
+layout,layout,,which sections surround a page
+style,stile,,"the site's look: colours, fonts, spacing; never 'theme'"
+design,aspetto,menu,the screen where the look of the site is set (Design)
+template,modello,,the page an entry of a type is drawn with
+header,intestazione,,the top of every page
+footer,piè di pagina,,the bottom of every page
+sidebar,barra laterale,,the narrow column beside a page's blocks
+hero,hero,,"the big opening of a page: a title, a few words and buttons"
+pop-up,pop-up,,a section that opens over the page
+typeface,carattere,,"a font family, for headings or for text"
+ready-made,pronto all'uso,,"made by Uhlaka for the owner to start from (ready-made parts, ready-made sites)"
+draft,bozza,,a change not yet published
+publish,pubblicare,,make visible to visitors
+preview,anteprima,,a draft seen before it is published
+review,revisione,content,reading an entry before it is published
+review,recensione,shop,"what a buyer says of a product, with stars"
+category,categoria,,a group of entries
+tag,tag,,a word that cuts across categories
+owner,proprietario,,the person who may do everything on the site
+editor,editor,person,a person who may change any content
+editor,editor,tool,the visual editor of pages
+author,autore,,a person who writes their own entries
+contributor,collaboratore,,a person who writes entries that others publish
+visitor,visitatore,,"someone who reads the site, with or without an account"
+member,membro,,a visitor with a membership level
+extension,estensione,,an add-on installed on the site; never plugin
+media,media,,the site's library of pictures and files (Media)
+media library,libreria media,,"the same library, when named in a sentence"
+file,file,,a file of any kind
+upload,caricare,,send a file to the site
+download,scaricare,,bring a file from the site
+link,link,,what leads to another page
+site,sito,,what the owner makes with Uhlaka
+admin,admin,,the part of the program only its people see
+settings,impostazioni,,"the screen Settings, and what is set"
+Me,Io,menu,the screen of one's own account in the admin
+search engines,motori di ricerca,,"Google, Bing and the like"
+backup,backup,,the whole site in one file
+sign in,accedere,,open one's account
+sign out,uscire,,leave one's account
+password,password,,
+passkey,passkey,,"signing in with a fingerprint, a face or a PIN"
+two-factor sign-in,verifica in due passaggi,,a code from an app after the password
+backup codes,codici di riserva,,one-time codes for who lost their phone; not a backup of the site
+shop,negozio,,the part of the site that sells
+order,ordine,,what a buyer bought at once; not a sequence
+cart,carrello,,what a buyer has chosen so far
+checkout,checkout,,the page where an order is placed
+stock,magazzino,,how many of a product are left
+variant,variante,shop,"a product's size, colour and so on"
+coupon,coupon,,a code that lowers the price
+gift card,carta regalo,,a code that pays an order
+credit note,nota di credito,,the paper that takes back all or part of an invoice
+VAT,IVA,,the tax added to a price
+courier,corriere,,the company that delivers
+wishlist,lista dei desideri,,products a visitor keeps for later
+subscription,abbonamento,,what renews and is paid again
+newsletter,newsletter,,letters sent to those who signed up
+booking,prenotazione,,a time or a night a visitor takes
+deposit,acconto,,the part of a price paid first

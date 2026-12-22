@@ -1,28 +1,46 @@
 /**
- * The admin's names for its things (ADR 0078, ADR 0137 d3), given to the AI's
- * first pass and kept as Weblate's glossary (`glossary.csv`), so every
- * screen calls a thing by one name in each language.
+ * The names of Uhlaka's things in each language (ADR 0078, ADR 0137 d3), one
+ * file a language in `glossary/`: Weblate's glossary, and what the AI's first
+ * pass is told, so every screen calls a thing by one name. `en.csv` has the
+ * terms and what they mean, for a language that has no file yet.
  */
-export const GLOSSARY: { english: string; note: string }[] = [
-  { english: 'page', note: 'one page of the site (Pages); not a web page in general' },
-  { english: 'entry', note: 'one item of a content type, like a post, a product or an event' },
-  { english: 'content type', note: 'a kind of entries the owner defines (Posts, Products, Events)' },
-  { english: 'post', note: 'an entry of the built-in type Posts, a blog article' },
-  { english: 'block', note: 'one piece of a page (a heading, a picture, a form); not a building block of code' },
-  { english: 'section', note: 'a reusable group of blocks shown on several pages (the header, the footer, a pop-up)' },
-  { english: 'layout', note: 'which sections surround a page' },
-  { english: 'style', note: "the site's look: colours, fonts, spacing; never 'theme'" },
-  { english: 'template', note: "the page an entry of a type is drawn with" },
-  { english: 'ready-made', note: 'made by Uhlaka for the owner to start from (ready-made parts, ready-made sites)' },
-  { english: 'draft', note: 'a change not yet published' },
-  { english: 'publish', note: 'make visible to visitors' },
-  { english: 'owner', note: 'the person who may do everything on the site' },
-  { english: 'editor', note: 'a person who may change any content; also the visual editor of pages (context tells which)' },
-  { english: 'author', note: 'a person who writes their own entries' },
-  { english: 'visitor', note: 'someone who reads the site, with or without an account' },
-  { english: 'member', note: 'a visitor with a membership level' },
-  { english: 'extension', note: 'an add-on installed on the site; never plugin' },
-  { english: 'media', note: "the site's library of pictures and files" },
-  { english: 'shop, order, coupon, gift card', note: "the shop's usual words in that language's online shops" },
-  { english: 'sign in, sign out', note: "the usual words of that language's apps" },
-];
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const FOLDER = join(import.meta.dir, '..', 'glossary');
+
+export interface Term {
+  english: string;
+  /** The language's word; empty in `en.csv` and where nobody chose one. */
+  word: string;
+  /** Tells apart two terms with the same English ("review" of a product, of an entry). */
+  context: string;
+  note: string;
+}
+
+/** One line of CSV: quotes around what has a comma, doubled inside. No field here spans two lines. */
+function fields(line: string): string[] {
+  return [...line.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map((m) => m[1]?.replaceAll('""', '"') ?? m[2] ?? '');
+}
+
+export function parseGlossary(csv: string): Term[] {
+  const [head = '', ...lines] = csv.split(/\r?\n/).filter((line) => line.trim());
+  const names = fields(head);
+  return lines.map((line) => {
+    const row = Object.fromEntries(fields(line).map((value, i) => [names[i], value]));
+    return { english: row.source ?? '', word: row.target ?? '', context: row.context ?? '', note: row.developer_comments ?? '' };
+  });
+}
+
+/** The language's terms, or the English ones alone when it has no file. */
+export function glossary(language: string): Term[] {
+  const own = join(FOLDER, `${language}.csv`);
+  return parseGlossary(readFileSync(existsSync(own) ? own : join(FOLDER, 'en.csv'), 'utf8'));
+}
+
+/** The terms as lines of the AI's instructions. */
+export function glossaryLines(language: string): string {
+  return glossary(language)
+    .map((t) => `- ${t.english}${t.context ? ` (${t.context})` : ''}${t.word ? ` = ${t.word}` : ''}${t.note ? `: ${t.note}` : ''}`)
+    .join('\n');
+}

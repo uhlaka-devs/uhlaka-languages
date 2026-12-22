@@ -1,0 +1,67 @@
+source,target,context,developer_comments
+page,página,,one page of the site (Pages); not a web page in general
+entry,entrada,,"one item of a content type, like a post, a product or an event"
+content type,tipo de contenido,,"a kind of entries the owner defines (Posts, Products, Events)"
+post,artículo,,"an entry of the built-in type Posts, a blog article"
+block,bloque,,"one piece of a page (a heading, a picture, a form); not a building block of code"
+section,sección,,"a reusable group of blocks shown on several pages (the header, the footer, a pop-up)"
+layout,diseño de página,,which sections surround a page
+style,estilo,,"the site's look: colours, fonts, spacing; never 'theme'"
+design,apariencia,menu,the screen where the look of the site is set (Design)
+template,plantilla,,the page an entry of a type is drawn with
+header,cabecera,,the top of every page
+footer,pie,,the bottom of every page
+sidebar,barra lateral,,the narrow column beside a page's blocks
+hero,portada,,"the big opening of a page: a title, a few words and buttons"
+pop-up,ventana emergente,,a section that opens over the page
+typeface,tipografía,,"a font family, for headings or for text"
+ready-made,prediseñado,,"made by Uhlaka for the owner to start from (ready-made parts, ready-made sites)"
+draft,borrador,,a change not yet published
+publish,publicar,,make visible to visitors
+preview,vista previa,,a draft seen before it is published
+review,revisión,content,reading an entry before it is published
+review,reseña,shop,"what a buyer says of a product, with stars"
+category,categoría,,a group of entries
+tag,etiqueta,,a word that cuts across categories
+owner,propietario,,the person who may do everything on the site
+editor,editor,person,a person who may change any content
+editor,editor,tool,the visual editor of pages
+author,autor,,a person who writes their own entries
+contributor,colaborador,,a person who writes entries that others publish
+visitor,visitante,,"someone who reads the site, with or without an account"
+member,miembro,,a visitor with a membership level
+extension,extensión,,an add-on installed on the site; never plugin
+media,medios,,the site's library of pictures and files (Media)
+media library,biblioteca de medios,,"the same library, when named in a sentence"
+file,archivo,,a file of any kind
+upload,subir,,send a file to the site
+download,descargar,,bring a file from the site
+link,enlace,,what leads to another page
+site,sitio,,what the owner makes with Uhlaka
+admin,panel,,the part of the program only its people see
+settings,ajustes,,"the screen Settings, and what is set"
+Me,Yo,menu,the screen of one's own account in the admin
+search engines,buscadores,,"Google, Bing and the like"
+backup,copia de seguridad,,the whole site in one file
+sign in,iniciar sesión,,open one's account
+sign out,cerrar sesión,,leave one's account
+password,contraseña,,
+passkey,llave de acceso,,"signing in with a fingerprint, a face or a PIN"
+two-factor sign-in,verificación en dos pasos,,a code from an app after the password
+backup codes,códigos de respaldo,,one-time codes for who lost their phone; not a backup of the site
+shop,tienda,,the part of the site that sells
+order,pedido,,what a buyer bought at once; not a sequence
+cart,carrito,,what a buyer has chosen so far
+checkout,pago,,the page where an order is placed
+stock,existencias,,how many of a product are left
+variant,variante,shop,"a product's size, colour and so on"
+coupon,cupón,,a code that lowers the price
+gift card,tarjeta regalo,,a code that pays an order
+credit note,factura rectificativa,,the paper that takes back all or part of an invoice
+VAT,IVA,,the tax added to a price
+courier,empresa de transporte,,the company that delivers
+wishlist,lista de deseos,,products a visitor keeps for later
+subscription,suscripción,,what renews and is paid again
+newsletter,boletín,,letters sent to those who signed up
+booking,reserva,,a time or a night a visitor takes
+deposit,anticipo,,the part of a price paid first
