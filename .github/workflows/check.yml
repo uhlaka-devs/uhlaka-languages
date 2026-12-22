@@ -20,7 +20,8 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: cd uhlaka && bun install --frozen-lockfile
       - run: bun run typecheck
-      - run: bun test
+      # Only these tests: the checkout of uhlaka beside them has its own.
+      - run: bun test ./test/
       - name: Each language as the program reads it
         run: |
           jq -r '.languages[] | "\(.language)\t\(.name)"' languages.config.json | while IFS=$'\t' read -r code name; do
