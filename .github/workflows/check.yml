@@ -1,5 +1,5 @@
 # Every change: the scripts' types and tests, and each language file read as
-# the program reads it, so nothing Weblate or the AI wrote breaks a site.
+# the program reads it, so nothing a volunteer or the AI wrote breaks a site.
 name: check
 on:
   pull_request:

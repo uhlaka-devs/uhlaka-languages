@@ -6,7 +6,7 @@
  * For each extension folder there (`<name>/manifest.json`), writes
  * `extensions/<name>/en.json`: every English sentence its `messages` translate
  * (the package keys its words by their English), each mapped to itself, as
- * Weblate's plain "JSON file" source. A language the package already says
+ * one plain JSON file. A language the package already says
  * (`messages.ro`) starts that language's file, without replacing what a person
  * wrote here.
  */

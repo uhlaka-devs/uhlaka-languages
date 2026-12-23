@@ -4,13 +4,13 @@
  *
  *   bun scripts/draft.ts <source.json> <target.json> <language> [--name=Français] [--at-most=4000]
  *
- * `source.json` is the English in Weblate's i18next v4 form (what
+ * `source.json` is the English in i18next's v4 form (what
  * `bun tools/languages.ts source` writes in `uhlaka`); `target.json` is the
  * language's file beside it. Only a message the target does not have is
  * drafted: a translation a person wrote is never touched. A draft whose
  * `{places}` are not the English ones is dropped, and drafted again the next
- * time. On Weblate a drafted message arrives as translated, not approved, so
- * its reviewers still see it to review.
+ * time. On uhlaka.org a draft is shown as one, for people to read and approve
+ * (ADR 0164).
  *
  * Runs in this repository's CI with the project's key (ANTHROPIC_API_KEY),
  * never on a site.
@@ -25,7 +25,7 @@ const SUFFIX = new RegExp(`^(.+)_(${FORMS.join('|')})$`);
 /** Messages a request: enough to share the instructions, few enough to read back whole. */
 const BATCH = 60;
 
-/** A file Weblate wrote nested, read as the flat keys it was given. */
+/** A file written nested, read as the flat keys it was given. */
 export function flatKeys(value: Record<string, unknown>, prefix = ''): Record<string, string> {
   const out: Record<string, string> = {};
   for (const [key, inner] of Object.entries(value)) {

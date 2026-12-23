@@ -28,7 +28,7 @@ describe('the first pass by AI', () => {
     ]);
   });
 
-  test('reads a file Weblate wrote nested', () => {
+  test('reads a file written nested', () => {
     expect(flatKeys({ site: { menu: 'Menu' }, admin: { posts_one: 'x' } })).toEqual({ 'site.menu': 'Menu', 'admin.posts_one': 'x' });
   });
 });

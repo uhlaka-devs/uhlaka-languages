@@ -1,6 +1,6 @@
 /**
  * The names of Uhlaka's things in each language (ADR 0078, ADR 0137 d3), one
- * file a language in `glossary/`: Weblate's glossary, and what the AI's first
+ * file a language in `glossary/`: shown beside each text on uhlaka.org, and what the AI's first
  * pass is told, so every screen calls a thing by one name. `en.csv` has the
  * terms and what they mean, for a language that has no file yet.
  */

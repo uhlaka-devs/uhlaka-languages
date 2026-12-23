@@ -6,8 +6,8 @@
  * For each language of `languages.config.json` that ships no pack inside the
  * program and is at least `offerAt` translated (AI drafts counting, d7), it
  * builds `<language>.json` with the program's own tool (checked as a site
- * checks it), with `$reviewed` from Weblate when WEBLATE_TOKEN is set, and
- * signs it with the key that signs extensions. Each extension of
+ * checks it), with `$reviewed` from `reviewed.json` (what people approved on
+ * uhlaka.org, `scripts/reviewed.ts`), and signs it with the key that signs extensions. Each extension of
  * `extensions/<name>/` gets `<language>~<name>.json`. The list given with
  * `--catalog` (the one published before) keeps the packs of earlier
  * versions; this version's are added, and the result is written to
@@ -25,7 +25,6 @@ const RELEASES = `https://github.com/${REPOSITORY}/releases/download/`;
 interface Config {
   languages: { language: string; name: string; shipped?: boolean }[];
   offerAt: number;
-  weblate: { url: string; project: string; core: string };
 }
 interface PackFile {
   url: string;
@@ -40,21 +39,6 @@ interface Listed {
   reviewed: number;
   packs: Record<string, PackFile>;
   extensions: Record<string, PackFile>;
-}
-
-/** How much people reviewed (approved) on Weblate, 0 to 1; 0 when it cannot be asked. */
-async function reviewedOn(config: Config, component: string, language: string): Promise<number> {
-  const token = process.env.WEBLATE_TOKEN;
-  if (!token) return 0;
-  try {
-    const code = language.replace('-', '_');
-    const response = await fetch(`${config.weblate.url}/api/translations/${config.weblate.project}/${component}/${code}/statistics/`, { headers: { authorization: `Token ${token}` } });
-    if (!response.ok) return 0;
-    const stats = (await response.json()) as { approved_percent?: number };
-    return Math.min(1, Math.max(0, (stats.approved_percent ?? 0) / 100));
-  } catch {
-    return 0;
-  }
 }
 
 async function sign(uhlaka: string, file: string, key: string, url: string): Promise<PackFile> {
@@ -74,13 +58,14 @@ if (import.meta.main) {
   mkdirSync(out, { recursive: true });
   const config = JSON.parse(readFileSync('languages.config.json', 'utf8')) as Config;
   const before: { languages?: Listed[] } = value('catalog') && existsSync(value('catalog')) ? JSON.parse(readFileSync(value('catalog'), 'utf8')) : {};
+  const shares: Record<string, Record<string, number>> = existsSync('reviewed.json') ? JSON.parse(readFileSync('reviewed.json', 'utf8')) : {};
   const extensions = existsSync('extensions') ? readdirSync('extensions').filter((n) => /^[a-z0-9][a-z0-9-]{0,39}$/.test(n)) : [];
   const listed: Listed[] = [];
   for (const { language, name, shipped } of config.languages) {
     if (shipped) continue;
     const source = join('core', `${language}.json`);
     if (!existsSync(source)) continue;
-    const reviewed = await reviewedOn(config, config.weblate.core, language);
+    const reviewed = Math.min(1, Math.max(0, shares[language]?.core ?? 0));
     const pack = join(out, `${language}.json`);
     const said = await $`bun ${join(uhlaka, 'tools/languages.ts')} pack ${source} ${language} ${name} ${pack} --reviewed=${reviewed}`.text();
     console.log(said.trim());
