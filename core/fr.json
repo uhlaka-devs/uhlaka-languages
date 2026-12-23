@@ -3626,7 +3626,7 @@
   "site.giftCardFromWho": ", de la part de {from}",
   "site.cartCouponMinimum": "Le code promo {code} s’applique à partir de {sum} de produits.",
   "site.cartCouponGone": "Le code promo {code} ne peut plus être utilisé : il a été retiré.",
-  "site.cartCheckout": "Passer la commande",
+  "site.cartCheckout": "Commander avec obligation de paiement",
   "site.cartToCheckout": "Passer au paiement",
   "site.checkout": "Paiement",
   "site.checkoutContact": "Vos coordonnées",
