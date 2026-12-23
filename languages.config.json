@@ -8,6 +8,6 @@
     { "language": "it", "name": "Italiano" },
     { "language": "de", "name": "Deutsch" }
   ],
-  "offerAt": 0.9,
-  "weblate": { "url": "https://hosted.weblate.org", "project": "uhlaka", "core": "core" }
+  "extensions": ["accounting-ro", "ai", "bookings", "cargus", "courses", "efactura-ro", "fancourier", "netopia", "newsletter", "sameday", "search-console", "sms", "stripe", "subscriptions"],
+  "offerAt": 0.9
 }

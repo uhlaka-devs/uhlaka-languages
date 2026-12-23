@@ -1,6 +1,7 @@
-# Keeps the English up to date with uhlaka's main branch, and drafts by AI
-# what each language lacks (ADR 0137 d3), as translations Weblate's reviewers
-# still review. A person's translation is never replaced. Without the secret
+# Keeps the English up to date with uhlaka's main branch, takes what people
+# approved on uhlaka.org (ADR 0164), and drafts by AI what each language still
+# lacks (ADR 0137 d3), for people to review there. A person's translation is
+# never replaced by a draft. Without the secret
 # ANTHROPIC_API_KEY only the English is brought up to date.
 name: sync
 on:
@@ -29,7 +30,13 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: cd uhlaka && bun install --frozen-lockfile
       - name: English from the program
-        run: bun uhlaka/tools/languages.ts source core/en.json
+        run: |
+          bun uhlaka/tools/languages.ts source core/en.json
+          bun uhlaka/tools/languages.ts to-platform uhlaka/languages/ro.json core/ro.json
+      # The English is brought up to date even when the site does not answer; the step still shows as failed.
+      - name: What people approved on uhlaka.org
+        continue-on-error: true
+        run: bun scripts/reviewed.ts
       - name: Drafts by AI for what is missing
         if: env.HAS_KEY == 'true'
         env:
@@ -44,5 +51,5 @@ jobs:
         run: |
           git config user.name 'uhlaka-languages'
           git config user.email 'uhlaka-languages@users.noreply.github.com'
-          git add core
-          git diff --cached --quiet || (git commit -m "English from uhlaka, and drafts by AI for what was missing" && git push)
+          git add core extensions reviewed.json
+          git diff --cached --quiet || (git commit -m "English from uhlaka, what people approved on uhlaka.org, and drafts for what was missing" && git push)
