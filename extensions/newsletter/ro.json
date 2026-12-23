@@ -59,5 +59,15 @@
   "Time zone of the times issues are sent at": "Fusul orar al orelor la care se trimit numerele",
   "Send it only to the list (empty: to everyone)": "Trimite-l doar listei (gol: tuturor)",
   "Send at (such as 2026-12-24 09:00; empty: when it is published)": "Trimite-l la (de exemplu 2026-12-24 09:00; gol: când e publicat)",
-  "Subscribed, by list": "Abonați, pe liste"
+  "Subscribed, by list": "Abonați, pe liste",
+  "brought": "adus, neîntrebat încă",
+  "asked": "întrebat, nu a confirmat",
+  "Brought from": "Adus din",
+  "Bring a list": "Adu o listă",
+  "The list from the other service (CSV)": "Lista din celălalt serviciu (CSV)",
+  "Ask the people brought if they still want it": "Întreabă oamenii aduși dacă îl mai vor",
+  "Bring them, and ask each once": "Adu-i și întreabă-l pe fiecare o dată",
+  "Brought from a list, not confirmed yet": "Aduși dintr-o listă, neconfirmați încă",
+  "Do you still want the newsletter of {site}?": "Mai vrei newsletterul {site}?",
+  "Hello {name},\n\nYou were on the list of {site}, which now sends its newsletter from its own site. To keep receiving it, open this page and press its button:\n\n{link}\n\nIf you do nothing, you will not hear from us again. To say no now: {unsubscribe}": "Bună, {name},\n\nErai pe lista {site}, care își trimite acum newsletterul de pe propriul site. Ca să-l primești în continuare, deschide pagina de mai jos și apasă butonul ei:\n\n{link}\n\nDacă nu faci nimic, nu mai primești nimic de la noi. Ca să spui nu acum: {unsubscribe}"
 }

@@ -8,6 +8,6 @@
     { "language": "it", "name": "Italiano" },
     { "language": "de", "name": "Deutsch" }
   ],
-  "extensions": ["accounting-ro", "ai", "bookings", "cargus", "courses", "efactura-ro", "fancourier", "netopia", "newsletter", "sameday", "search-console", "sms", "stripe", "subscriptions"],
+  "extensions": ["accounting-ro", "ai", "bookings", "cargus", "courses", "efactura-ro", "fancourier", "netopia", "newsletter", "sameday", "search-console", "sms", "stripe", "subscriptions", "translate"],
   "offerAt": 0.9
 }
