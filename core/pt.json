@@ -3626,7 +3626,7 @@
   "site.giftCardFromWho": ", de {from}",
   "site.cartCouponMinimum": "O cupão {code} aplica-se a partir de {sum} em produtos.",
   "site.cartCouponGone": "O cupão {code} já não pode ser usado: foi retirado.",
-  "site.cartCheckout": "Fazer a encomenda",
+  "site.cartCheckout": "Encomenda com obrigação de pagar",
   "site.cartToCheckout": "Ir para o checkout",
   "site.checkout": "Checkout",
   "site.checkoutContact": "Os seus dados",
