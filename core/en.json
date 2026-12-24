@@ -133,6 +133,7 @@
   "admin.check.groups.security": "Security",
   "admin.check.home": "The home page is not published: visitors find nothing at the site's address.",
   "admin.check.examples": "Still holds example words: \"{text}\". It is not published until they are replaced or deleted.",
+  "admin.check.footer": "The footer still says what the ready-made site wrote: \"{text}\". Visitors see it on every page; write your own in Design, Footer.",
   "admin.check.unpublished": "Visitors are led to \"{title}\" ({text}), which is not published.",
   "admin.check.broken": "A link leads to {text}, an address the site does not have. The site is not exported until it is fixed.",
   "admin.check.unnamed": "This picture has no description, for people who cannot see it.",
