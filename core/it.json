@@ -1108,6 +1108,7 @@
   "admin.mail.security": "Connessione",
   "admin.mail.tls": "Cifrata (TLS)",
   "admin.mail.plain": "Non cifrata, solo per un server su questa macchina",
+  "admin.mail.tlsPorts": "La porta 465 usa TLS fin dall'inizio. Qualsiasi altra porta, come la 587, parte in chiaro e passa a TLS (STARTTLS) prima che venga inviata la password.",
   "admin.mail.port25": "Cloudflare chiude la porta 25: usa la 465 (TLS dall'inizio) o la 587 (STARTTLS), che il tuo server di posta offre anche.",
   "admin.mail.platform": "Senza un server di posta qui, il sito invia tramite Email Service di Cloudflare. Il dominio del mittente deve essere aggiunto a Email Service nel tuo account Cloudflare.",
   "admin.mail.user": "Nome utente",

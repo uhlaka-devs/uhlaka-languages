@@ -17,5 +17,8 @@
   "Check the card payment": "Verifică plata cu cardul",
   "Refund by card": "Rambursează pe card",
   "Card": "Card",
-  "Card payments": "Plăți cu cardul"
+  "Card payments": "Plăți cu cardul",
+  "Given back": "Dat înapoi",
+  "Stripe refunds": "Rambursări Stripe",
+  "Give money back to the card": "Dă banii înapoi pe card"
 }
