@@ -17,5 +17,8 @@
   "State": "Status",
   "Stripe session": "Stripe-Sitzung",
   "Take a renewal by the card kept": "Verlängerung von der gespeicherten Karte einziehen",
-  "Webhook signing secret (whsec_…)": "Signaturschlüssel des Webhooks (whsec_…)"
+  "Webhook signing secret (whsec_…)": "Signaturschlüssel des Webhooks (whsec_…)",
+  "Give money back to the card": "Geld auf die Karte zurückgeben",
+  "Given back": "Zurückgegeben",
+  "Stripe refunds": "Stripe-Erstattungen"
 }

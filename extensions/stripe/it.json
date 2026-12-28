@@ -17,5 +17,8 @@
   "State": "Stato",
   "Stripe session": "Sessione Stripe",
   "Take a renewal by the card kept": "Incassa un rinnovo con la carta salvata",
-  "Webhook signing secret (whsec_…)": "Segreto di firma del webhook (whsec_…)"
+  "Webhook signing secret (whsec_…)": "Segreto di firma del webhook (whsec_…)",
+  "Give money back to the card": "Restituisci il denaro sulla carta",
+  "Given back": "Restituito",
+  "Stripe refunds": "Rimborsi Stripe"
 }
