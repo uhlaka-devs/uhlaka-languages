@@ -1272,6 +1272,7 @@
   "admin.ext.secrets": "hold secrets: {list}",
   "admin.ext.calls": "call: {list}",
   "admin.ext.callsNothing": "call nothing outside this program",
+  "admin.ext.callsYours": "call an address you choose, typed in “{field}”: only you set it, and a new address clears its secrets",
   "admin.ext.onBlock": "offer “{action}” on a block in the editor",
   "admin.ext.onPage": "offer “{action}” on a page in the editor",
   "admin.ext.onMedia": "describe each picture uploaded, and those without a description in Media (“{action}”)",
